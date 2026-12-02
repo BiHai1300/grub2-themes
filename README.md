@@ -1,6 +1,9 @@
 ![banner](banner.png?raw=true)
 
+本分支将字体改为了 MiSans VF 和 JetBrainsMono NFM
+
 ## Installation:
+
 Usage:  `sudo ./install.sh [OPTIONS...]`
 ```
   -t, --theme                 theme variant(s)          [tela|vimix|stylish|whitesur]       (default is tela)
